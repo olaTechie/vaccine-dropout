@@ -297,7 +297,7 @@
     "lo": 0.09,
     "hi": 0.22
    },
-   "evidence": "Assumed value; the range spans the minimum and maximum percentage-point effects in two trials [35,36]"
+   "evidence": "The value and its range were assumed for the scenario, not taken from a published estimate. Two trials found that incentives raised immunisation coverage [35,36], but neither reports an effect in the form used here"
   }
  ],
  "states": {
