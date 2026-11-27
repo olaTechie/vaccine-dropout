@@ -30,7 +30,7 @@ function Body({ e }) {
         <Stat label="Break-even for S1" value={fixed(be1.daly_per_prevented_dropout, 4)} sub={`DALYs per prevented dropout, about ${fixed(be1.times_base, 1)} times the base-case value`} />
       </div>
 
-      <Section eyebrow="Table 7" title="Cost-effectiveness against current practice, for 3,194 children">
+      <Section eyebrow="Table 8" title="Cost-effectiveness against current practice, for 3,194 children">
         <DataTable
           caption={`Base case ${fixed(e.daly.base, 3)} DALYs averted per prevented dropout. ICER: additional naira per DALY averted, against current practice; the next column uses the lower disease-specific value of ${fixed(e.daly.low, 3)}. Frontier status indicates whether a strategy is potentially efficient when all are compared; strict dominance means another strategy costs less and provides more benefit.`}
           columns={[
@@ -111,7 +111,7 @@ function Body({ e }) {
 
       <Note tone="info" label="Inputs">
         Costs are those incurred by the health system. No unit cost had a documented source or price year, intervention effects are assumptions
-        (see the Simulation tab, Table 8), and the health gain per prevented dropout rests on global rather than Nigerian disease burden
+        (see the Simulation tab, Table 7), and the health gain per prevented dropout rests on global rather than Nigerian disease burden
         (0.005 to 0.029 DALYs). The economic and inequality results show how conclusions depend on assumptions; they cannot identify which
         strategy offers value for money.
       </Note>

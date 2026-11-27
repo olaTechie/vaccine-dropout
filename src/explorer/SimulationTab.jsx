@@ -22,7 +22,7 @@ function Body({ s }) {
         The risk model was linked to a simulation of individual children through two vaccination steps (microsimulation). At each step an
         assumed intervention effect reduced dropout probability by a set proportion, and intervention costs were added. Results are averages
         over 1,000 resampled sets of communities, each generating 10,000 simulated children. The effects and costs are assumptions with weak
-        support (Table 8 below), so these are not observed programme effects and do not support a policy recommendation. Scenario S4
+        support (Table 7 below), so these are not observed programme effects and do not support a policy recommendation. Scenario S4
         (an offline reinforcement-learning assignment) and S5 (an allocation that could not be evaluated) are reported in Supplementary S6 and S7.
       </Note>
 
@@ -99,7 +99,7 @@ function Body({ s }) {
         <Source>Supplementary S6.7 and S6.8 (manuscript Figure 6).</Source>
       </Section>
 
-      <Section eyebrow="Table 8" title="Assumed intervention effects and unit costs">
+      <Section eyebrow="Table 7" title="Assumed intervention effects and unit costs">
         <DataTable
           caption="Effects were applied as proportional reductions in dropout probability. No active intervention had a published estimate in the form used. Text as printed in the manuscript."
           columns={[

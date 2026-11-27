@@ -10,7 +10,7 @@ Usage:
 
 Reads committed files only (the reanalysis outputs in <project>/reanalysis,
 the revision outputs in <revision>/output, the clean manuscript for the
-wording of Table 8). Writes ten aggregate JSON files. Nothing record-level
+wording of Table 7). Writes ten aggregate JSON files. Nothing record-level
 is written: the smallest cell is a state of 27 children.
 
 The analysis repository is read only. Its HEAD and `git status --porcelain`
@@ -334,7 +334,7 @@ for fs in ("full", "no_zone"):
         "auc_gap_vs_test": ci(gap.gap, gap.gap_ci_low, gap.gap_ci_high),
     }
 
-# ------------------------------------------------------------------ simulation (Tables 6 and 8, Figures 5 and 6)
+# ------------------------------------------------------------------ simulation (Tables 6 and 7, Figures 5 and 6)
 sr = pd.read_csv(R / "06_microsim" / "scenario_results.csv").set_index("scenario")
 cal = pd.read_csv(R / "06_microsim" / "calibration.csv")
 ts = pd.read_csv(R / "06_microsim" / "targeting_sensitivity.csv")
@@ -344,8 +344,9 @@ pt = pd.read_csv(R / "06_microsim" / "parameter_table.csv").set_index("action")
 
 from docx import Document  # noqa: E402
 
-t8 = Document(str(args.manuscript)).tables[7]
-assert t8.rows[0].cells[0].text == "Action" and len(t8.rows) == 6
+# Table 7 (assumed effects and costs), found by its header rather than its position
+t8 = next(t for t in Document(str(args.manuscript)).tables if t.rows[0].cells[0].text == "Action")
+assert len(t8.rows) == 6
 assumptions = []
 PT = {"a1": "SMS reminder", "a2": "CHW home visit", "a3": "Facility recall", "a4": "Conditional incentive"}
 for row in t8.rows[2:]:
@@ -388,7 +389,7 @@ simulation = {
 }
 assert len(simulation["states"]["rows"]) == 37 and sum(x["n"] for x in simulation["states"]["rows"]) == 3194
 
-# ------------------------------------------------------------------ economics (Table 7, Figures 7 to 9)
+# ------------------------------------------------------------------ economics (Table 8, Figures 7 to 9)
 D = O / "daly"
 det = pd.read_csv(D / "deterministic_by_spec.csv")
 d1 = det[det.spec == "D1_fixed_upper_bound"].set_index("scenario")
