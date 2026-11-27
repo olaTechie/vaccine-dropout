@@ -126,7 +126,7 @@ function Body({ s }) {
         <div className="mt-4">
           <Note tone="info" label="State names">
             The state names here come from the survey&apos;s own state codes. They correct the names in Figure 5 of the submitted manuscript, where
-            each state&apos;s value was shown under another state&apos;s name; the figure will be updated.
+            each state&apos;s value was shown under another state&apos;s name; the figure has been corrected in the revised manuscript.
           </Note>
         </div>
         <div className="mt-8 grid gap-6 xl:grid-cols-2">
