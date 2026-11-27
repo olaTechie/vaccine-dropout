@@ -12,18 +12,18 @@ describe('dataLoader', () => {
       ok: true,
       json: () => Promise.resolve({ foo: 1 }),
     });
-    const data = await loadData('cascade');
-    expect(fetch).toHaveBeenCalledWith('/vaccine-dropout/data/cascade.json');
+    const data = await loadData('headline');
+    expect(fetch).toHaveBeenCalledWith('/vaccine-dropout/data/headline.json');
     expect(data).toEqual({ foo: 1 });
   });
 
-  it('caches by name — second call does not refetch', async () => {
+  it('caches by name, so a second call does not refetch', async () => {
     fetch.mockResolvedValueOnce({
       ok: true,
       json: () => Promise.resolve({ cached: true }),
     });
-    await loadData('cascade');
-    await loadData('cascade');
+    await loadData('headline');
+    await loadData('headline');
     expect(fetch).toHaveBeenCalledTimes(1);
   });
 

@@ -1,75 +1,42 @@
-# Dropout Website
+# Predicting DTP vaccination dropout across Nigeria: results dashboard
 
-Cinematic interactive website for the Nigeria DTP1 to DTP3 vaccine dropout study (Warwick Applied Health, Warwick Medical School). Built with Vite, React 19, React Three Fiber, Zustand, Tailwind, and Recharts.
+Interactive results for the study "Predicting DTP vaccination dropout across Nigeria: a machine-learning study with exploratory simulation of targeted outreach" (Uthman OA, Uthman MMB, Adamu AA, Wiysonge CN, Yaya S, Wiysonge CS; manuscript under review). Warwick Centre for Global Health Research, Warwick Medical School, University of Warwick.
 
-Production URL: https://olatechie.github.io/vaccine-dropout/
+Live site: https://olatechie.github.io/vaccine-dropout/
 
-## Run locally
+Every number is pre-computed from the 2024 Nigeria Demographic and Health Survey analysis and the revised manuscript. Nothing is connected to live data. Simulated and economic results are exploratory and rest on assumed intervention effects and costs.
+
+## Pages
+
+| Route | Content |
+|---|---|
+| `#/` | Summary of the main findings |
+| `#/explorer?tab=...` | Cohort, prediction, two models, contributions, fairness, zones, simulation, economics, equity, methods and data |
+
+Links from the earlier version of the site (`#/story`, `#/policy`, `#/simulation`, `#/explorer/methods`) redirect to the matching page.
+
+## Data
+
+`public/data/*.json` holds ten aggregate files. Nothing record-level is published; the smallest group shown is a state of 27 children. The files are written by:
 
 ```bash
-npm install --legacy-peer-deps
-npm run dev
+python3 -I -B scripts/build_paper3_revision_data.py \
+  --project <analysis repository> \
+  --revision <revision analysis folder> \
+  --manuscript <clean revised manuscript .docx>
 ```
 
-Dev server: http://localhost:5173/vaccine-dropout/
+The script reads committed analysis outputs only and checks that the analysis repository is unchanged before and after.
 
-`--legacy-peer-deps` is required because `@react-three/drei` still declares React 18 as a peer while the app runs on React 19.
-
-## Build
+## Run, test and build
 
 ```bash
-npm run build        # emits dist/ (~2 MB)
-npm run preview      # serves dist at http://localhost:4173/vaccine-dropout/
-```
-
-## Test
-
-```bash
-npx vitest run       # unit tests (interp, dataLoader, scenario store, format)
+npm ci --legacy-peer-deps
+npm run dev          # http://localhost:5173/vaccine-dropout/
+npx vitest run
+npm run build        # dist/
 ```
 
 ## Deploy
 
-- **Automatic (preferred):** push to `main`. The GitHub Actions workflow `.github/workflows/deploy-pages.yml` builds and publishes to GitHub Pages.
-- **Manual:** `npm run build && npm run deploy` publishes the local `dist/` directory with `gh-pages`.
-
-## Data preparation
-
-Data JSONs live in `public/data/` and are built by two Python scripts:
-
-```bash
-# Fast (<1 min): materialises the 8 core JSON artefacts consumed by Policy/Explorer/Story
-python scripts/prepare_website_data.py
-
-# Long-running (hours): generates scenario_cube.json (225 configs) for the what-if sliders
-python scripts/precompute_scenarios.py
-```
-
-Core artefacts currently materialised:
-
-- `cascade.json` · `shap_summary.json` · `scenarios.json` · `icer.json`
-- `ceac.json` · `psa_summary.json` · `validation.json` · `cohort_sample.json`
-
-`scenario_cube.json` is optional at runtime. When absent, the Simulation route falls back to the discrete `scenarios.json` values without client-side trilinear interpolation.
-
-## Routes
-
-| Path | Description |
-|------|-------------|
-| `/` | Landing page |
-| `/story` | 5-act Three.js hero journey (scrollama-driven, lazy loaded) |
-| `/story/transcript` | Accessible text transcript of the Story route |
-| `/policy` | Fast policy brief MVP with headline metrics and cascade |
-| `/simulation` | Interactive what-if sandbox (lazy loaded, uses scenario cube when present) |
-| `/explorer` | 8-tab data explorer (cascade, SHAP, scenarios, ICER, CEAC, PSA, validation, cohort) |
-| `/explorer/methods` | Methods, assumptions, and reproducibility notes |
-
-## Known limitations
-
-- **Calibration gap (5.6 pp):** the underlying XGBoost dropout classifier shows a ~5.6 percentage-point gap between predicted and observed dropout in the lowest-risk decile after isotonic recalibration. Users should treat individual risk scores as ordinal rather than absolute probabilities. See `/explorer/methods` and the calibration figures in `outputs/stage1/` for full disclosure.
-- The scenario cube is precomputed offline and interpolated trilinearly in the browser; sliders outside the convex hull of the 225 training configurations extrapolate and are flagged in the UI.
-- WebGL is required for `/story` and `/simulation`; both routes fall back to a static illustration with a link to the transcript when WebGL is unavailable.
-
-## Accessibility
-
-Targets WCAG 2.1 AA. All interactive controls are keyboard reachable, `prefers-reduced-motion` disables camera flights and parallax, and every Three.js scene has a text transcript equivalent under `/story/transcript`.
+A push to `main` runs `.github/workflows/deploy-pages.yml`, which tests, builds and publishes `dist/` to GitHub Pages.

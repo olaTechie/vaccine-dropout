@@ -1,0 +1,257 @@
+{
+ "arms": [
+  {
+   "arm": "M47",
+   "n_predictors": 47,
+   "removed": "none",
+   "role": "primary",
+   "cv_auc": 0.726771,
+   "cv_sd": 0.029947,
+   "folds_beating_primary": null,
+   "auc": {
+    "est": 0.752668,
+    "lo": 0.710736,
+    "hi": 0.796257
+   },
+   "auc_diff": null,
+   "delong_p": null,
+   "pr_auc": 0.335959,
+   "brier": 0.154889,
+   "slope": {
+    "est": 1.761217,
+    "lo": 1.398744,
+    "hi": 2.21176
+   },
+   "intercept": -1.099311,
+   "recalibrated_slope": 1.114203,
+   "top30_capture_oof": {
+    "est": 0.614407,
+    "lo": 0.558187,
+    "hi": 0.649169
+   },
+   "in_common_of_959": null,
+   "in_common_pct": null,
+   "s3_dtp3": 0.883878,
+   "s3_diff_pp": null,
+   "s3_cost": 368.8195
+  },
+  {
+   "arm": "M46",
+   "n_predictors": 46,
+   "removed": "vaccination record",
+   "role": null,
+   "cv_auc": 0.680431,
+   "cv_sd": 0.029593,
+   "folds_beating_primary": 2,
+   "auc": {
+    "est": 0.71027,
+    "lo": 0.661135,
+    "hi": 0.757353
+   },
+   "auc_diff": {
+    "est": -0.042398,
+    "lo": -0.079716,
+    "hi": -0.008248
+   },
+   "delong_p": 0.066118,
+   "pr_auc": 0.272299,
+   "brier": 0.155944,
+   "slope": {
+    "est": 1.585877,
+    "lo": 1.196336,
+    "hi": 2.070644
+   },
+   "intercept": -1.049073,
+   "recalibrated_slope": 1.185334,
+   "top30_capture_oof": {
+    "est": 0.527542,
+    "lo": 0.482027,
+    "hi": 0.576276
+   },
+   "in_common_of_959": 725,
+   "in_common_pct": 75.5996,
+   "s3_dtp3": 0.884961,
+   "s3_diff_pp": {
+    "est": 0.1083,
+    "lo": 0.02,
+    "hi": 0.22
+   },
+   "s3_cost": 368.8279
+  },
+  {
+   "arm": "M45",
+   "n_predictors": 45,
+   "removed": "record and contact count",
+   "role": null,
+   "cv_auc": 0.685822,
+   "cv_sd": 0.028847,
+   "folds_beating_primary": 5,
+   "auc": {
+    "est": 0.718206,
+    "lo": 0.669662,
+    "hi": 0.763769
+   },
+   "auc_diff": {
+    "est": -0.034462,
+    "lo": -0.070578,
+    "hi": 0.0
+   },
+   "delong_p": 0.119533,
+   "pr_auc": 0.300441,
+   "brier": 0.158221,
+   "slope": {
+    "est": 1.746211,
+    "lo": 1.317762,
+    "hi": 2.250986
+   },
+   "intercept": -1.04049,
+   "recalibrated_slope": 1.198794,
+   "top30_capture_oof": {
+    "est": 0.542373,
+    "lo": 0.496857,
+    "hi": 0.582355
+   },
+   "in_common_of_959": 710,
+   "in_common_pct": 74.0355,
+   "s3_dtp3": 0.884897,
+   "s3_diff_pp": {
+    "est": 0.1019,
+    "lo": 0.01,
+    "hi": 0.22
+   },
+   "s3_cost": 368.8191
+  },
+  {
+   "arm": "M39",
+   "n_predictors": 39,
+   "removed": "record and seven of uncertain timing",
+   "role": null,
+   "cv_auc": 0.671236,
+   "cv_sd": 0.031585,
+   "folds_beating_primary": 0,
+   "auc": {
+    "est": 0.700497,
+    "lo": 0.650858,
+    "hi": 0.749859
+   },
+   "auc_diff": {
+    "est": -0.052171,
+    "lo": -0.091425,
+    "hi": -0.016371
+   },
+   "delong_p": 0.024957,
+   "pr_auc": 0.262944,
+   "brier": 0.166751,
+   "slope": {
+    "est": 1.490469,
+    "lo": 1.085086,
+    "hi": 1.944309
+   },
+   "intercept": -1.235448,
+   "recalibrated_slope": 1.112316,
+   "top30_capture_oof": {
+    "est": 0.529661,
+    "lo": 0.486012,
+    "hi": 0.577893
+   },
+   "in_common_of_959": 726,
+   "in_common_pct": 75.7039,
+   "s3_dtp3": 0.884814,
+   "s3_diff_pp": {
+    "est": 0.0936,
+    "lo": 0.01,
+    "hi": 0.2
+   },
+   "s3_cost": 368.8143
+  },
+  {
+   "arm": "M38",
+   "n_predictors": 38,
+   "removed": "record, contact count and seven of uncertain timing",
+   "role": "implementation",
+   "cv_auc": 0.675008,
+   "cv_sd": 0.030662,
+   "folds_beating_primary": 1,
+   "auc": {
+    "est": 0.719908,
+    "lo": 0.669878,
+    "hi": 0.768335
+   },
+   "auc_diff": {
+    "est": -0.03276,
+    "lo": -0.073295,
+    "hi": 0.005051
+   },
+   "delong_p": 0.166785,
+   "pr_auc": 0.289753,
+   "brier": 0.167701,
+   "slope": {
+    "est": 1.677815,
+    "lo": 1.258026,
+    "hi": 2.187979
+   },
+   "intercept": -1.2216,
+   "recalibrated_slope": 1.147156,
+   "top30_capture_oof": {
+    "est": 0.533898,
+    "lo": 0.490482,
+    "hi": 0.582611
+   },
+   "in_common_of_959": 713,
+   "in_common_pct": 74.3483,
+   "s3_dtp3": 0.8848,
+   "s3_diff_pp": {
+    "est": 0.0922,
+    "lo": 0.0097,
+    "hi": 0.21
+   },
+   "s3_cost": 368.8177
+  }
+ ],
+ "timing_counts": {
+  "before": 38,
+  "unknown": 8,
+  "after": 1
+ },
+ "after": [
+  {
+   "variable": "h1a",
+   "label": "Home-based vaccination record"
+  }
+ ],
+ "uncertain": [
+  {
+   "variable": "s1112s",
+   "label": "Willing to receive a COVID-19 vaccine"
+  },
+  {
+   "variable": "s1112p",
+   "label": "Received a COVID-19 vaccine"
+  },
+  {
+   "variable": "h34",
+   "label": "Vitamin A supplementation"
+  },
+  {
+   "variable": "v393",
+   "label": "Mother visited by a family-planning fieldworker in the past 12 months"
+  },
+  {
+   "variable": "h69",
+   "label": "Vaccination venue"
+  },
+  {
+   "variable": "contact_count",
+   "label": "Health-service contact count (antenatal visits plus facility delivery)"
+  },
+  {
+   "variable": "h11",
+   "label": "Recent diarrhoea"
+  },
+  {
+   "variable": "h22",
+   "label": "Recent fever"
+  }
+ ],
+ "targeted_per_model": 959
+}

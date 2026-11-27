@@ -27,6 +27,7 @@ body {
   background:
     radial-gradient(circle at top, rgba(43, 67, 119, 0.9) 0%, rgba(14, 22, 36, 0.92) 32%, rgba(5, 7, 12, 1) 72%),
     linear-gradient(180deg, #09111c 0%, #05070c 100%);
+  background-attachment: fixed;
   text-rendering: optimizeLegibility;
 }
 

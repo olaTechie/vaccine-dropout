@@ -1,0 +1,161 @@
+{
+ "paper": {
+  "title": "Predicting DTP vaccination dropout across Nigeria: a machine-learning study with exploratory simulation of targeted outreach",
+  "authors": [
+   "Olalekan A. Uthman",
+   "Muhammed M. B. Uthman",
+   "Abdu A. Adamu",
+   "Constance N. Wiysonge",
+   "Sanni Yaya",
+   "Charles S. Wiysonge"
+  ],
+  "affiliation": "Warwick Medical School, University of Warwick, United Kingdom (first author)",
+  "status": "Manuscript under review"
+ },
+ "n": 3194,
+ "events": 472,
+ "clusters": 1140,
+ "dropout_weighted_pct": {
+  "est": 14.6165,
+  "lo": 13.0294,
+  "hi": 16.2037
+ },
+ "zone_low": {
+  "zone": "South South",
+  "n": 454,
+  "events": 45,
+  "dropout_pct": {
+   "est": 8.5594,
+   "lo": 5.3731,
+   "hi": 11.7457
+  }
+ },
+ "zone_high": {
+  "zone": "North Central",
+  "n": 541,
+  "events": 111,
+  "dropout_pct": {
+   "est": 19.5946,
+   "lo": 15.2184,
+   "hi": 23.9708
+  }
+ },
+ "auc_primary": {
+  "est": 0.752668,
+  "lo": 0.710736,
+  "hi": 0.796257
+ },
+ "auc_implementation": {
+  "est": 0.719908,
+  "lo": 0.669878,
+  "hi": 0.768335
+ },
+ "slope_primary": {
+  "est": 1.761217,
+  "lo": 1.398744,
+  "hi": 2.21176
+ },
+ "capture_primary": {
+  "est": 0.614407,
+  "lo": 0.558187,
+  "hi": 0.649169
+ },
+ "capture_implementation": {
+  "est": 0.533898,
+  "lo": 0.490482,
+  "hi": 0.582611
+ },
+ "overlap_pct": 74.3483,
+ "gap_maternal_education": {
+  "axis": "Maternal education",
+  "gap": {
+   "est": 0.458065,
+   "lo": 0.41,
+   "hi": 0.541198
+  },
+  "highest": "No education",
+  "lowest": "Higher"
+ },
+ "gap_wealth": {
+  "axis": "Wealth quintile",
+  "gap": {
+   "est": 0.45127,
+   "lo": 0.389801,
+   "hi": 0.560323
+  },
+  "highest": "Q1 poorest",
+  "lowest": "Q5 richest"
+ },
+ "pooled_zone_auc": {
+  "est": 0.718728,
+  "lo": 0.665169,
+  "hi": 0.772287,
+  "pi_lo": 0.583528,
+  "pi_hi": 0.853927,
+  "i2": 0.758513,
+  "q_p": 0.000921
+ },
+ "zone_slope_range": [
+  0.937875,
+  1.891538
+ ],
+ "sim_s0": {
+  "id": "S0",
+  "label": "S0: Current practice",
+  "reconstructed": false,
+  "dtp3": {
+   "est": 0.868833,
+   "lo": 0.853897,
+   "hi": 0.8842
+  },
+  "cost": {
+   "est": 0.0,
+   "lo": 0.0,
+   "hi": 0.0
+  },
+  "additional_per_10000": 0.0
+ },
+ "sim_s2": {
+  "id": "S2",
+  "label": "S2: CHW visits for all",
+  "reconstructed": false,
+  "dtp3": {
+   "est": 0.890933,
+   "lo": 0.876798,
+   "hi": 0.905303
+  },
+  "cost": {
+   "est": 996.3723,
+   "lo": 588.8844,
+   "hi": 1516.4784
+  },
+  "additional_per_10000": 221.008
+ },
+ "sim_s3": {
+  "id": "S3",
+  "label": "S3: Risk-targeted outreach",
+  "reconstructed": false,
+  "dtp3": {
+   "est": 0.883878,
+   "lo": 0.869895,
+   "hi": 0.898305
+  },
+  "cost": {
+   "est": 368.8195,
+   "lo": 240.6896,
+   "hi": 526.8178
+  },
+  "additional_per_10000": 150.458
+ },
+ "observed_national": {
+  "est": 0.853835,
+  "lo": 0.837963,
+  "hi": 0.869706
+ },
+ "threshold": 148212.95,
+ "icer_s1": 314507.94,
+ "icer_s3": 832505.32,
+ "break_even_s1": 0.062482,
+ "p_best_s0": 0.925,
+ "p_best_s1": 0.075
+}

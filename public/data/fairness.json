@@ -1,0 +1,310 @@
+{
+ "cutoff": 0.5,
+ "gaps": [
+  {
+   "axis": "Maternal education",
+   "gap": {
+    "est": 0.458065,
+    "lo": 0.41,
+    "hi": 0.541198
+   },
+   "highest": "No education",
+   "lowest": "Higher"
+  },
+  {
+   "axis": "Wealth quintile",
+   "gap": {
+    "est": 0.45127,
+    "lo": 0.389801,
+    "hi": 0.560323
+   },
+   "highest": "Q1 poorest",
+   "lowest": "Q5 richest"
+  },
+  {
+   "axis": "Zone",
+   "gap": {
+    "est": 0.24095,
+    "lo": 0.191248,
+    "hi": 0.379288
+   },
+   "highest": "North Central",
+   "lowest": "South West"
+  },
+  {
+   "axis": "Residence",
+   "gap": {
+    "est": 0.217438,
+    "lo": 0.148043,
+    "hi": 0.283734
+   },
+   "highest": "Rural",
+   "lowest": "Urban"
+  },
+  {
+   "axis": "Ethnicity",
+   "gap": {
+    "est": 0.194006,
+    "lo": 0.153058,
+    "hi": 0.387912
+   },
+   "highest": "Other (merged)",
+   "lowest": "v131 code 138"
+  }
+ ],
+ "groups": [
+  {
+   "axis": "Wealth quintile",
+   "group": "Q1 poorest",
+   "n": 532,
+   "events": 94,
+   "sensitivity": {
+    "est": 0.531915,
+    "lo": 0.457627,
+    "hi": 0.620703
+   }
+  },
+  {
+   "axis": "Wealth quintile",
+   "group": "Q2",
+   "n": 502,
+   "events": 102,
+   "sensitivity": {
+    "est": 0.519608,
+    "lo": 0.44925,
+    "hi": 0.600074
+   }
+  },
+  {
+   "axis": "Wealth quintile",
+   "group": "Q3",
+   "n": 619,
+   "events": 106,
+   "sensitivity": {
+    "est": 0.349057,
+    "lo": 0.272727,
+    "hi": 0.424242
+   }
+  },
+  {
+   "axis": "Wealth quintile",
+   "group": "Q4",
+   "n": 772,
+   "events": 108,
+   "sensitivity": {
+    "est": 0.277778,
+    "lo": 0.215385,
+    "hi": 0.338991
+   }
+  },
+  {
+   "axis": "Wealth quintile",
+   "group": "Q5 richest",
+   "n": 769,
+   "events": 62,
+   "sensitivity": {
+    "est": 0.080645,
+    "lo": 0.025641,
+    "hi": 0.131579
+   }
+  },
+  {
+   "axis": "Residence",
+   "group": "Urban",
+   "n": 1564,
+   "events": 231,
+   "sensitivity": {
+    "est": 0.25974,
+    "lo": 0.213834,
+    "hi": 0.304644
+   }
+  },
+  {
+   "axis": "Residence",
+   "group": "Rural",
+   "n": 1630,
+   "events": 241,
+   "sensitivity": {
+    "est": 0.477178,
+    "lo": 0.421769,
+    "hi": 0.534607
+   }
+  },
+  {
+   "axis": "Zone",
+   "group": "North Central",
+   "n": 541,
+   "events": 111,
+   "sensitivity": {
+    "est": 0.495495,
+    "lo": 0.419319,
+    "hi": 0.577521
+   }
+  },
+  {
+   "axis": "Zone",
+   "group": "North East",
+   "n": 659,
+   "events": 110,
+   "sensitivity": {
+    "est": 0.454545,
+    "lo": 0.386667,
+    "hi": 0.534501
+   }
+  },
+  {
+   "axis": "Zone",
+   "group": "North West",
+   "n": 635,
+   "events": 85,
+   "sensitivity": {
+    "est": 0.258824,
+    "lo": 0.185147,
+    "hi": 0.333333
+   }
+  },
+  {
+   "axis": "Zone",
+   "group": "South East",
+   "n": 505,
+   "events": 66,
+   "sensitivity": {
+    "est": 0.287879,
+    "lo": 0.193472,
+    "hi": 0.36845
+   }
+  },
+  {
+   "axis": "Zone",
+   "group": "South South",
+   "n": 454,
+   "events": 45,
+   "sensitivity": {
+    "est": 0.333333,
+    "lo": 0.227146,
+    "hi": 0.43337
+   }
+  },
+  {
+   "axis": "Zone",
+   "group": "South West",
+   "n": 400,
+   "events": 55,
+   "sensitivity": {
+    "est": 0.254545,
+    "lo": 0.157854,
+    "hi": 0.354839
+   }
+  },
+  {
+   "axis": "Maternal education",
+   "group": "No education",
+   "n": 846,
+   "events": 155,
+   "sensitivity": {
+    "est": 0.458065,
+    "lo": 0.397956,
+    "hi": 0.533352
+   }
+  },
+  {
+   "axis": "Maternal education",
+   "group": "Primary",
+   "n": 363,
+   "events": 68,
+   "sensitivity": {
+    "est": 0.426471,
+    "lo": 0.340909,
+    "hi": 0.523839
+   }
+  },
+  {
+   "axis": "Maternal education",
+   "group": "Secondary",
+   "n": 1451,
+   "events": 216,
+   "sensitivity": {
+    "est": 0.347222,
+    "lo": 0.295986,
+    "hi": 0.398376
+   }
+  },
+  {
+   "axis": "Maternal education",
+   "group": "Higher",
+   "n": 534,
+   "events": 33,
+   "sensitivity": {
+    "est": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   }
+  },
+  {
+   "axis": "Ethnicity",
+   "group": "v131 code 130",
+   "n": 702,
+   "events": 91,
+   "sensitivity": {
+    "est": 0.318681,
+    "lo": 0.238052,
+    "hi": 0.396226
+   }
+  },
+  {
+   "axis": "Ethnicity",
+   "group": "v131 code 138",
+   "n": 615,
+   "events": 72,
+   "sensitivity": {
+    "est": 0.263889,
+    "lo": 0.175,
+    "hi": 0.340438
+   }
+  },
+  {
+   "axis": "Ethnicity",
+   "group": "v131 code 298",
+   "n": 362,
+   "events": 54,
+   "sensitivity": {
+    "est": 0.277778,
+    "lo": 0.176369,
+    "hi": 0.37931
+   }
+  },
+  {
+   "axis": "Ethnicity",
+   "group": "v131 code 109",
+   "n": 227,
+   "events": 43,
+   "sensitivity": {
+    "est": 0.348837,
+    "lo": 0.233269,
+    "hi": 0.48
+   }
+  },
+  {
+   "axis": "Ethnicity",
+   "group": "v131 code 179",
+   "n": 64,
+   "events": 22,
+   "sensitivity": {
+    "est": 0.454545,
+    "lo": 0.293908,
+    "hi": 0.615385
+   }
+  },
+  {
+   "axis": "Ethnicity",
+   "group": "Other (merged)",
+   "n": 1224,
+   "events": 190,
+   "sensitivity": {
+    "est": 0.457895,
+    "lo": 0.398146,
+    "hi": 0.522533
+   }
+  }
+ ]
+}

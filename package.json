@@ -1,7 +1,7 @@
 {
   "name": "dropout-website",
   "private": true,
-  "version": "0.1.0",
+  "version": "0.2.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -9,24 +9,15 @@
     "preview": "vite preview",
     "test": "vitest",
     "test:ui": "vitest --ui",
-    "lint": "eslint .",
-    "deploy": "gh-pages -d dist"
+    "lint": "eslint ."
   },
   "dependencies": {
-    "@react-three/drei": "^10.7.7",
-    "@react-three/fiber": "^9.5.0",
-    "@react-three/postprocessing": "^2.16.0",
-    "d3": "^7.9.0",
-    "framer-motion": "^12.38.0",
     "lucide-react": "^0.475.0",
     "react": "^19.2.4",
     "react-dom": "^19.2.4",
     "react-is": "^19.2.5",
     "react-router-dom": "^7.14.0",
-    "react-scrollama": "^2.4.2",
-    "recharts": "^3.8.1",
-    "three": "^0.183.2",
-    "zustand": "^5.0.12"
+    "recharts": "^3.8.1"
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.2.2",
@@ -38,7 +29,6 @@
     "@types/react-dom": "^19.2.3",
     "@vitejs/plugin-react": "^6.0.1",
     "eslint": "^9.39.4",
-    "gh-pages": "^6.3.0",
     "jsdom": "^26.0.0",
     "tailwindcss": "^4.2.2",
     "vite": "^8.0.1",

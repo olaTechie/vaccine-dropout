@@ -1,0 +1,288 @@
+{
+ "flow": [
+  {
+   "step": "Child records in the NDHS 2024 child recode",
+   "n": 27783
+  },
+  {
+   "step": "Living children",
+   "n": 25577
+  },
+  {
+   "step": "Aged 12 to 23 months",
+   "n": 4980
+  },
+  {
+   "step": "Received DTP1 (analytic sample)",
+   "n": 3194
+  }
+ ],
+ "split": {
+  "train": 2523,
+  "test": 671,
+  "train_events": 382,
+  "test_events": 90,
+  "train_clusters": 909,
+  "test_clusters": 231,
+  "clusters": 1140
+ },
+ "n": 3194,
+ "events": 472,
+ "dropout_unweighted_pct": 14.7777,
+ "dropout_weighted_pct": {
+  "est": 14.6165,
+  "lo": 13.0294,
+  "hi": 16.2037
+ },
+ "zones": [
+  {
+   "zone": "North Central",
+   "n": 541,
+   "events": 111,
+   "dropout_pct": {
+    "est": 19.5946,
+    "lo": 15.2184,
+    "hi": 23.9708
+   }
+  },
+  {
+   "zone": "North East",
+   "n": 659,
+   "events": 110,
+   "dropout_pct": {
+    "est": 16.8481,
+    "lo": 13.1077,
+    "hi": 20.5885
+   }
+  },
+  {
+   "zone": "North West",
+   "n": 635,
+   "events": 85,
+   "dropout_pct": {
+    "est": 13.7574,
+    "lo": 10.3385,
+    "hi": 17.1764
+   }
+  },
+  {
+   "zone": "South East",
+   "n": 505,
+   "events": 66,
+   "dropout_pct": {
+    "est": 14.0584,
+    "lo": 9.9736,
+    "hi": 18.1432
+   }
+  },
+  {
+   "zone": "South South",
+   "n": 454,
+   "events": 45,
+   "dropout_pct": {
+    "est": 8.5594,
+    "lo": 5.3731,
+    "hi": 11.7457
+   }
+  },
+  {
+   "zone": "South West",
+   "n": 400,
+   "events": 55,
+   "dropout_pct": {
+    "est": 12.988,
+    "lo": 9.3998,
+    "hi": 16.5762
+   }
+  }
+ ],
+ "table1": [
+  {
+   "characteristic": "Child sex",
+   "p": 0.470074,
+   "rows": [
+    {
+     "level": "Female",
+     "n": 1599,
+     "pct": 50.3034
+    },
+    {
+     "level": "Male",
+     "n": 1595,
+     "pct": 49.6966
+    }
+   ]
+  },
+  {
+   "characteristic": "Maternal education",
+   "p": 2.6e-05,
+   "rows": [
+    {
+     "level": "None",
+     "n": 846,
+     "pct": 29.3036
+    },
+    {
+     "level": "Primary",
+     "n": 363,
+     "pct": 12.1479
+    },
+    {
+     "level": "Secondary",
+     "n": 1451,
+     "pct": 42.7839
+    },
+    {
+     "level": "Higher",
+     "n": 534,
+     "pct": 15.7645
+    }
+   ]
+  },
+  {
+   "characteristic": "Paternal education",
+   "p": 1e-06,
+   "rows": [
+    {
+     "level": "None",
+     "n": 632,
+     "pct": 21.7084
+    },
+    {
+     "level": "Primary",
+     "n": 291,
+     "pct": 8.9406
+    },
+    {
+     "level": "Secondary",
+     "n": 1299,
+     "pct": 39.2339
+    },
+    {
+     "level": "Higher",
+     "n": 762,
+     "pct": 23.566
+    },
+    {
+     "level": "Don't know (code 8)",
+     "n": 48,
+     "pct": 1.8886
+    },
+    {
+     "level": "Missing",
+     "n": 162,
+     "pct": 4.6626
+    }
+   ]
+  },
+  {
+   "characteristic": "Wealth quintile",
+   "p": 1.4e-05,
+   "rows": [
+    {
+     "level": "Q1 poorest",
+     "n": 532,
+     "pct": 16.4252
+    },
+    {
+     "level": "Q2",
+     "n": 502,
+     "pct": 17.5759
+    },
+    {
+     "level": "Q3",
+     "n": 619,
+     "pct": 19.1071
+    },
+    {
+     "level": "Q4",
+     "n": 772,
+     "pct": 23.3064
+    },
+    {
+     "level": "Q5 richest",
+     "n": 769,
+     "pct": 23.5854
+    }
+   ]
+  },
+  {
+   "characteristic": "Residence",
+   "p": 0.441215,
+   "rows": [
+    {
+     "level": "Urban",
+     "n": 1564,
+     "pct": 48.8811
+    },
+    {
+     "level": "Rural",
+     "n": 1630,
+     "pct": 51.1189
+    }
+   ]
+  },
+  {
+   "characteristic": "Geopolitical zone",
+   "p": 0.007552,
+   "rows": [
+    {
+     "level": "North Central",
+     "n": 541,
+     "pct": 15.3578
+    },
+    {
+     "level": "North East",
+     "n": 659,
+     "pct": 20.2261
+    },
+    {
+     "level": "North West",
+     "n": 635,
+     "pct": 28.4293
+    },
+    {
+     "level": "South East",
+     "n": 505,
+     "pct": 10.5515
+    },
+    {
+     "level": "South South",
+     "n": 454,
+     "pct": 11.2571
+    },
+    {
+     "level": "South West",
+     "n": 400,
+     "pct": 14.1783
+    }
+   ]
+  },
+  {
+   "characteristic": "Vaccination card",
+   "p": 0.0,
+   "rows": [
+    {
+     "level": "Not held (0)",
+     "n": 591,
+     "pct": 16.9847
+    },
+    {
+     "level": "Held, seen (1)",
+     "n": 2286,
+     "pct": 74.3397
+    },
+    {
+     "level": "Other codes (2 to 8)",
+     "n": 317,
+     "pct": 8.6756
+    }
+   ]
+  }
+ ],
+ "maternal_age": {
+  "mean": 29.7706,
+  "se": 0.1452,
+  "p": 0.036321
+ }
+}

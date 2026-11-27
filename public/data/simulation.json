@@ -1,0 +1,605 @@
+{
+ "scenarios": [
+  {
+   "id": "S0",
+   "label": "S0: Current practice",
+   "reconstructed": false,
+   "dtp3": {
+    "est": 0.868833,
+    "lo": 0.853897,
+    "hi": 0.8842
+   },
+   "cost": {
+    "est": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "additional_per_10000": 0.0
+  },
+  {
+   "id": "S1",
+   "label": "S1: SMS for all",
+   "reconstructed": false,
+   "dtp3": {
+    "est": 0.879614,
+    "lo": 0.864492,
+    "hi": 0.8944
+   },
+   "cost": {
+    "est": 99.8395,
+    "lo": 58.0437,
+    "hi": 152.4845
+   },
+   "additional_per_10000": 107.81
+  },
+  {
+   "id": "S2",
+   "label": "S2: CHW visits for all",
+   "reconstructed": false,
+   "dtp3": {
+    "est": 0.890933,
+    "lo": 0.876798,
+    "hi": 0.905303
+   },
+   "cost": {
+    "est": 996.3723,
+    "lo": 588.8844,
+    "hi": 1516.4784
+   },
+   "additional_per_10000": 221.008
+  },
+  {
+   "id": "S3",
+   "label": "S3: Risk-targeted outreach",
+   "reconstructed": false,
+   "dtp3": {
+    "est": 0.883878,
+    "lo": 0.869895,
+    "hi": 0.898305
+   },
+   "cost": {
+    "est": 368.8195,
+    "lo": 240.6896,
+    "hi": 526.8178
+   },
+   "additional_per_10000": 150.458
+  },
+  {
+   "id": "S6",
+   "label": "S6: Improved recall (reconstructed)",
+   "reconstructed": true,
+   "dtp3": {
+    "est": 0.896703,
+    "lo": 0.883598,
+    "hi": 0.910805
+   },
+   "cost": {
+    "est": 3010.2136,
+    "lo": 1745.996,
+    "hi": 4569.2367
+   },
+   "additional_per_10000": 278.703
+  },
+  {
+   "id": "S7",
+   "label": "S7: Incentives for poorest (reconstructed)",
+   "reconstructed": true,
+   "dtp3": {
+    "est": 0.872261,
+    "lo": 0.8575,
+    "hi": 0.887302
+   },
+   "cost": {
+    "est": 270.1589,
+    "lo": 149.7655,
+    "hi": 421.6677
+   },
+   "additional_per_10000": 34.28
+  }
+ ],
+ "calibration": [
+  {
+   "level": "National",
+   "observed": {
+    "est": 0.853835,
+    "lo": 0.837963,
+    "hi": 0.869706
+   },
+   "simulated": 0.868833,
+   "abs_error": 0.014998,
+   "within_ci": true
+  },
+  {
+   "level": "North Central",
+   "observed": {
+    "est": 0.804054,
+    "lo": 0.760074,
+    "hi": 0.848034
+   },
+   "simulated": 0.820698,
+   "abs_error": 0.016644,
+   "within_ci": true
+  },
+  {
+   "level": "North East",
+   "observed": {
+    "est": 0.831519,
+    "lo": 0.793903,
+    "hi": 0.869135
+   },
+   "simulated": 0.822104,
+   "abs_error": 0.009414,
+   "within_ci": true
+  },
+  {
+   "level": "North West",
+   "observed": {
+    "est": 0.862426,
+    "lo": 0.828048,
+    "hi": 0.896804
+   },
+   "simulated": 0.851926,
+   "abs_error": 0.0105,
+   "within_ci": true
+  },
+  {
+   "level": "South East",
+   "observed": {
+    "est": 0.859416,
+    "lo": 0.818287,
+    "hi": 0.900545
+   },
+   "simulated": 0.916366,
+   "abs_error": 0.05695,
+   "within_ci": false
+  },
+  {
+   "level": "South South",
+   "observed": {
+    "est": 0.914406,
+    "lo": 0.882355,
+    "hi": 0.946457
+   },
+   "simulated": 0.93591,
+   "abs_error": 0.021504,
+   "within_ci": true
+  },
+  {
+   "level": "South West",
+   "observed": {
+    "est": 0.87012,
+    "lo": 0.834036,
+    "hi": 0.906204
+   },
+   "simulated": 0.901753,
+   "abs_error": 0.031633,
+   "within_ci": true
+  }
+ ],
+ "tolerance": 0.01,
+ "targeting": [
+  {
+   "top_pct": 10,
+   "dtp3": {
+    "est": 0.88051,
+    "lo": 0.865498,
+    "hi": 0.8954
+   },
+   "cost": {
+    "est": 189.5078,
+    "lo": 130.4637,
+    "hi": 260.117
+   }
+  },
+  {
+   "top_pct": 25,
+   "dtp3": {
+    "est": 0.883,
+    "lo": 0.868698,
+    "hi": 0.8977
+   },
+   "cost": {
+    "est": 323.9968,
+    "lo": 215.6238,
+    "hi": 455.6775
+   }
+  },
+  {
+   "top_pct": 30,
+   "dtp3": {
+    "est": 0.883878,
+    "lo": 0.869895,
+    "hi": 0.898305
+   },
+   "cost": {
+    "est": 368.8195,
+    "lo": 240.6896,
+    "hi": 526.8178
+   },
+   "is_s3": true
+  },
+  {
+   "top_pct": 50,
+   "dtp3": {
+    "est": 0.886779,
+    "lo": 0.8732,
+    "hi": 0.901005
+   },
+   "cost": {
+    "est": 548.1261,
+    "lo": 337.5848,
+    "hi": 816.669
+   }
+  },
+  {
+   "top_pct": 75,
+   "dtp3": {
+    "est": 0.889528,
+    "lo": 0.8754,
+    "hi": 0.903802
+   },
+   "cost": {
+    "est": 772.2575,
+    "lo": 462.438,
+    "hi": 1168.411
+   }
+  }
+ ],
+ "implementation_model_s3": {
+  "est": 0.0922,
+  "lo": 0.0097,
+  "hi": 0.21
+ },
+ "assumptions": [
+  {
+   "action": "a1 SMS reminder",
+   "unit_cost": 50,
+   "cost_source": "Not documented",
+   "price_year": "Not documented",
+   "effect": {
+    "est": 0.1,
+    "lo": 0.05,
+    "hi": 0.15
+   },
+   "evidence": "Assumed value. Published trials report risk ratios of 1.16 to 1.47 and one odds ratio of 2.15, none of which translates directly to a 10% proportional reduction"
+  },
+  {
+   "action": "a2 CHW home visit",
+   "unit_cost": 500,
+   "cost_source": "Not documented",
+   "price_year": "Not documented",
+   "effect": {
+    "est": 0.2,
+    "lo": 0.15,
+    "hi": 0.25
+   },
+   "evidence": "Assumed value, derived from a risk difference of 15 to 25 percentage points reported in a general evidence synthesis; the original trial could not be verified"
+  },
+  {
+   "action": "a3 Facility recall",
+   "unit_cost": 1500,
+   "cost_source": "Not documented",
+   "price_year": "Not documented",
+   "effect": {
+    "est": 0.25,
+    "lo": 0.2,
+    "hi": 0.3
+   },
+   "evidence": "Assumed value, derived from a risk difference of 20 to 30 percentage points. The cited trial [34] found no effect on its primary outcome (risk ratios 0.94, 95% CI 0.87 to 1.02, and 0.97, 95% CI 0.90 to 1.04); the value used reflects a secondary timeliness outcome in one arm (risk ratio 1.46, 95% CI 1.02 to 2.09)"
+  },
+  {
+   "action": "a4 Conditional incentive",
+   "unit_cost": 800,
+   "cost_source": "Not documented",
+   "price_year": "Not documented",
+   "effect": {
+    "est": 0.14,
+    "lo": 0.09,
+    "hi": 0.22
+   },
+   "evidence": "Assumed value; the range spans the minimum and maximum percentage-point effects in two trials [35,36]"
+  }
+ ],
+ "states": {
+  "method": "National simulated S3 increase scaled by each state's observed (unweighted) dropout relative to the national rate. Not state-level simulations; no state-specific uncertainty.",
+  "national_uplift_pp_used": 1.4812,
+  "rows": [
+   {
+    "state": "Borno",
+    "zone": "North East",
+    "n": 108,
+    "events": 42,
+    "per_1000": 38.9794,
+    "name_in_submitted_figure": "Bayelsa"
+   },
+   {
+    "state": "Benue",
+    "zone": "North Central",
+    "n": 63,
+    "events": 22,
+    "per_1000": 35.0019,
+    "name_in_submitted_figure": "Jigawa"
+   },
+   {
+    "state": "Zamfara",
+    "zone": "North West",
+    "n": 27,
+    "events": 8,
+    "per_1000": 29.6986,
+    "name_in_submitted_figure": "Adamawa"
+   },
+   {
+    "state": "Plateau",
+    "zone": "North Central",
+    "n": 104,
+    "events": 29,
+    "per_1000": 27.9495,
+    "name_in_submitted_figure": "Gombe"
+   },
+   {
+    "state": "Oyo",
+    "zone": "South West",
+    "n": 65,
+    "events": 17,
+    "per_1000": 26.2147,
+    "name_in_submitted_figure": "Katsina"
+   },
+   {
+    "state": "Kwara",
+    "zone": "North Central",
+    "n": 50,
+    "events": 12,
+    "per_1000": 24.0559,
+    "name_in_submitted_figure": "Kano"
+   },
+   {
+    "state": "Sokoto",
+    "zone": "North West",
+    "n": 30,
+    "events": 7,
+    "per_1000": 23.3876,
+    "name_in_submitted_figure": "Abia"
+   },
+   {
+    "state": "Kebbi",
+    "zone": "North West",
+    "n": 45,
+    "events": 10,
+    "per_1000": 22.2739,
+    "name_in_submitted_figure": "Edo"
+   },
+   {
+    "state": "Niger",
+    "zone": "North Central",
+    "n": 73,
+    "events": 16,
+    "per_1000": 21.9688,
+    "name_in_submitted_figure": "Ekiti"
+   },
+   {
+    "state": "Osun",
+    "zone": "South West",
+    "n": 60,
+    "events": 12,
+    "per_1000": 20.0465,
+    "name_in_submitted_figure": "Kebbi"
+   },
+   {
+    "state": "Ondo",
+    "zone": "South West",
+    "n": 42,
+    "events": 8,
+    "per_1000": 19.0919,
+    "name_in_submitted_figure": "Kwara"
+   },
+   {
+    "state": "Ebonyi",
+    "zone": "South East",
+    "n": 172,
+    "events": 31,
+    "per_1000": 18.0652,
+    "name_in_submitted_figure": "Ogun"
+   },
+   {
+    "state": "Kano",
+    "zone": "North West",
+    "n": 158,
+    "events": 28,
+    "per_1000": 17.7628,
+    "name_in_submitted_figure": "Delta"
+   },
+   {
+    "state": "Abia",
+    "zone": "South East",
+    "n": 77,
+    "events": 13,
+    "per_1000": 16.9224,
+    "name_in_submitted_figure": "Oyo"
+   },
+   {
+    "state": "Taraba",
+    "zone": "North East",
+    "n": 74,
+    "events": 12,
+    "per_1000": 16.254,
+    "name_in_submitted_figure": "Imo"
+   },
+   {
+    "state": "Akwa Ibom",
+    "zone": "South South",
+    "n": 68,
+    "events": 11,
+    "per_1000": 16.2141,
+    "name_in_submitted_figure": "Osun"
+   },
+   {
+    "state": "Adamawa",
+    "zone": "North East",
+    "n": 108,
+    "events": 17,
+    "per_1000": 15.7774,
+    "name_in_submitted_figure": "Benue"
+   },
+   {
+    "state": "Kogi",
+    "zone": "North Central",
+    "n": 58,
+    "events": 9,
+    "per_1000": 15.5534,
+    "name_in_submitted_figure": "Kaduna"
+   },
+   {
+    "state": "Yobe",
+    "zone": "North East",
+    "n": 125,
+    "events": 18,
+    "per_1000": 14.4335,
+    "name_in_submitted_figure": "Bauchi"
+   },
+   {
+    "state": "Edo",
+    "zone": "South South",
+    "n": 79,
+    "events": 11,
+    "per_1000": 13.9565,
+    "name_in_submitted_figure": "Lagos"
+   },
+   {
+    "state": "Nasarawa",
+    "zone": "North Central",
+    "n": 112,
+    "events": 15,
+    "per_1000": 13.424,
+    "name_in_submitted_figure": "Federal Capital Territory"
+   },
+   {
+    "state": "Ekiti",
+    "zone": "South West",
+    "n": 49,
+    "events": 6,
+    "per_1000": 12.2734,
+    "name_in_submitted_figure": "Kogi"
+   },
+   {
+    "state": "Bayelsa",
+    "zone": "South South",
+    "n": 66,
+    "events": 7,
+    "per_1000": 10.6307,
+    "name_in_submitted_figure": "Sokoto"
+   },
+   {
+    "state": "Kaduna",
+    "zone": "North West",
+    "n": 123,
+    "events": 13,
+    "per_1000": 10.5937,
+    "name_in_submitted_figure": "Ebonyi"
+   },
+   {
+    "state": "Federal Capital Territory",
+    "zone": "North Central",
+    "n": 81,
+    "events": 8,
+    "per_1000": 9.8995,
+    "name_in_submitted_figure": "Enugu"
+   },
+   {
+    "state": "Katsina",
+    "zone": "North West",
+    "n": 122,
+    "events": 12,
+    "per_1000": 9.859,
+    "name_in_submitted_figure": "Akwa Ibom"
+   },
+   {
+    "state": "Rivers",
+    "zone": "South South",
+    "n": 82,
+    "events": 8,
+    "per_1000": 9.7788,
+    "name_in_submitted_figure": "Rivers"
+   },
+   {
+    "state": "Gombe",
+    "zone": "North East",
+    "n": 117,
+    "events": 11,
+    "per_1000": 9.4236,
+    "name_in_submitted_figure": "Borno"
+   },
+   {
+    "state": "Imo",
+    "zone": "South East",
+    "n": 107,
+    "events": 10,
+    "per_1000": 9.3675,
+    "name_in_submitted_figure": "Plateau"
+   },
+   {
+    "state": "Anambra",
+    "zone": "South East",
+    "n": 80,
+    "events": 7,
+    "per_1000": 8.7704,
+    "name_in_submitted_figure": "Nasarawa"
+   },
+   {
+    "state": "Bauchi",
+    "zone": "North East",
+    "n": 127,
+    "events": 10,
+    "per_1000": 7.8923,
+    "name_in_submitted_figure": "Cross River"
+   },
+   {
+    "state": "Enugu",
+    "zone": "South East",
+    "n": 69,
+    "events": 5,
+    "per_1000": 7.2632,
+    "name_in_submitted_figure": "Niger"
+   },
+   {
+    "state": "Lagos",
+    "zone": "South West",
+    "n": 98,
+    "events": 7,
+    "per_1000": 7.1595,
+    "name_in_submitted_figure": "Yobe"
+   },
+   {
+    "state": "Delta",
+    "zone": "South South",
+    "n": 95,
+    "events": 6,
+    "per_1000": 6.3305,
+    "name_in_submitted_figure": "Taraba"
+   },
+   {
+    "state": "Ogun",
+    "zone": "South West",
+    "n": 86,
+    "events": 5,
+    "per_1000": 5.8275,
+    "name_in_submitted_figure": "Zamfara"
+   },
+   {
+    "state": "Jigawa",
+    "zone": "North West",
+    "n": 130,
+    "events": 7,
+    "per_1000": 5.3971,
+    "name_in_submitted_figure": "Anambra"
+   },
+   {
+    "state": "Cross River",
+    "zone": "South South",
+    "n": 64,
+    "events": 2,
+    "per_1000": 3.1323,
+    "name_in_submitted_figure": "Ondo"
+   }
+  ]
+ }
+}

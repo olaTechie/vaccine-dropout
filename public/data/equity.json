@@ -1,0 +1,128 @@
+{
+ "rows": [
+  {
+   "id": "S0",
+   "label": "S0: Current practice",
+   "erreygers": {
+    "est": 0.107423,
+    "lo": 0.064923,
+    "hi": 0.15158
+   },
+   "concentration": 0.031256,
+   "atkinson_05": 0.00091519,
+   "atkinson_15": 0.00273371,
+   "reduction": null,
+   "net_health": null
+  },
+  {
+   "id": "S1",
+   "label": "S1: SMS for all",
+   "erreygers": {
+    "est": 0.099149,
+    "lo": 0.060939,
+    "hi": 0.140029
+   },
+   "concentration": 0.028465,
+   "atkinson_05": 0.00076192,
+   "atkinson_15": 0.00227714,
+   "reduction": {
+    "est": 0.008274,
+    "lo": 0.001677,
+    "hi": 0.016749
+   },
+   "net_health": {
+    "est": 1.013924,
+    "lo": 0.424173,
+    "hi": 1.948494
+   }
+  },
+  {
+   "id": "S2",
+   "label": "S2: CHW visits for all",
+   "erreygers": {
+    "est": 0.090271,
+    "lo": 0.055334,
+    "hi": 0.127373
+   },
+   "concentration": 0.025558,
+   "atkinson_05": 0.00061594,
+   "atkinson_15": 0.00184147,
+   "reduction": {
+    "est": 0.017152,
+    "lo": 0.007076,
+    "hi": 0.028799
+   },
+   "net_health": {
+    "est": 2.078521,
+    "lo": 1.353557,
+    "hi": 2.985022
+   }
+  },
+  {
+   "id": "S3",
+   "label": "S3: Risk-targeted outreach",
+   "erreygers": {
+    "est": 0.092868,
+    "lo": 0.054903,
+    "hi": 0.134216
+   },
+   "concentration": 0.026534,
+   "atkinson_05": 0.00067151,
+   "atkinson_15": 0.00200674,
+   "reduction": {
+    "est": 0.014555,
+    "lo": 0.006736,
+    "hi": 0.023171
+   },
+   "net_health": {
+    "est": 1.415017,
+    "lo": 0.885785,
+    "hi": 2.10016
+   }
+  },
+  {
+   "id": "S6",
+   "label": "S6: Improved recall (reconstructed)",
+   "erreygers": {
+    "est": 0.085799,
+    "lo": 0.051522,
+    "hi": 0.121593
+   },
+   "concentration": 0.024121,
+   "atkinson_05": 0.0005497,
+   "atkinson_15": 0.00164386,
+   "reduction": {
+    "est": 0.021624,
+    "lo": 0.010364,
+    "hi": 0.035553
+   },
+   "net_health": {
+    "est": 2.621127,
+    "lo": 1.820445,
+    "hi": 3.594801
+   }
+  },
+  {
+   "id": "S7",
+   "label": "S7: Incentives for poorest (reconstructed)",
+   "erreygers": {
+    "est": 0.095343,
+    "lo": 0.055693,
+    "hi": 0.138136
+   },
+   "concentration": 0.027626,
+   "atkinson_05": 0.00080569,
+   "atkinson_15": 0.00240674,
+   "reduction": {
+    "est": 0.01208,
+    "lo": 0.005523,
+    "hi": 0.021223
+   },
+   "net_health": {
+    "est": 0.322394,
+    "lo": 0.125241,
+    "hi": 0.622116
+   }
+  }
+ ]
+}

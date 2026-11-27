@@ -1,0 +1,163 @@
+{
+ "primary": [
+  {
+   "variable": "h1a",
+   "label": "Home-based vaccination record",
+   "mean_abs_shap": 0.045332,
+   "timing": "after",
+   "domain": "Need"
+  },
+  {
+   "variable": "h34",
+   "label": "Vitamin A supplementation",
+   "mean_abs_shap": 0.020978,
+   "timing": "unknown",
+   "domain": "Need"
+  },
+  {
+   "variable": "Nightlights_Composite",
+   "label": "Night-time light intensity (community)",
+   "mean_abs_shap": 0.019853,
+   "timing": "before",
+   "domain": "Enabling"
+  },
+  {
+   "variable": "ITN_Coverage_2020",
+   "label": "Insecticide-treated net coverage (community)",
+   "mean_abs_shap": 0.016896,
+   "timing": "before",
+   "domain": "Enabling"
+  },
+  {
+   "variable": "antenat",
+   "label": "Antenatal care visits",
+   "mean_abs_shap": 0.015403,
+   "timing": "before",
+   "domain": "Need"
+  },
+  {
+   "variable": "com_uemp",
+   "label": "Unemployment rate (community)",
+   "mean_abs_shap": 0.015371,
+   "timing": "before",
+   "domain": "Enabling"
+  },
+  {
+   "variable": "v483a",
+   "label": "Travel time to a health facility",
+   "mean_abs_shap": 0.014721,
+   "timing": "before",
+   "domain": "Enabling"
+  },
+  {
+   "variable": "contact_count",
+   "label": "Health-service contact count (antenatal visits plus facility delivery)",
+   "mean_abs_shap": 0.014036,
+   "timing": "unknown",
+   "domain": "Need"
+  },
+  {
+   "variable": "mage",
+   "label": "Maternal age",
+   "mean_abs_shap": 0.013167,
+   "timing": "before",
+   "domain": "Predisposing"
+  },
+  {
+   "variable": "UN_Population_Density_2020",
+   "label": "Population density (community)",
+   "mean_abs_shap": 0.012531,
+   "timing": "before",
+   "domain": "Enabling"
+  }
+ ],
+ "implementation": [
+  {
+   "variable": "antenat",
+   "label": "Antenatal care visits",
+   "mean_abs_shap": 0.033426,
+   "timing": "before",
+   "domain": "Need"
+  },
+  {
+   "variable": "Nightlights_Composite",
+   "label": "Night-time light intensity (community)",
+   "mean_abs_shap": 0.022745,
+   "timing": "before",
+   "domain": "Enabling"
+  },
+  {
+   "variable": "v483a",
+   "label": "Travel time to a health facility",
+   "mean_abs_shap": 0.018459,
+   "timing": "before",
+   "domain": "Enabling"
+  },
+  {
+   "variable": "ITN_Coverage_2020",
+   "label": "Insecticide-treated net coverage (community)",
+   "mean_abs_shap": 0.017872,
+   "timing": "before",
+   "domain": "Enabling"
+  },
+  {
+   "variable": "fedu",
+   "label": "Partner's education",
+   "mean_abs_shap": 0.017611,
+   "timing": "before",
+   "domain": "Predisposing"
+  },
+  {
+   "variable": "mage",
+   "label": "Maternal age",
+   "mean_abs_shap": 0.016541,
+   "timing": "before",
+   "domain": "Predisposing"
+  },
+  {
+   "variable": "UN_Population_Density_2020",
+   "label": "Population density (community)",
+   "mean_abs_shap": 0.016073,
+   "timing": "before",
+   "domain": "Enabling"
+  },
+  {
+   "variable": "com_uemp",
+   "label": "Unemployment rate (community)",
+   "mean_abs_shap": 0.015249,
+   "timing": "before",
+   "domain": "Enabling"
+  },
+  {
+   "variable": "Travel_Times",
+   "label": "Travel time to the nearest city (community)",
+   "mean_abs_shap": 0.013738,
+   "timing": "before",
+   "domain": "Enabling"
+  },
+  {
+   "variable": "medu",
+   "label": "Maternal education",
+   "mean_abs_shap": 0.011652,
+   "timing": "before",
+   "domain": "Predisposing"
+  }
+ ],
+ "domains": [
+  {
+   "domain": "Enabling",
+   "sum_mean_abs_shap": 0.1431,
+   "n_features": 20
+  },
+  {
+   "domain": "Need",
+   "sum_mean_abs_shap": 0.1076,
+   "n_features": 11
+  },
+  {
+   "domain": "Predisposing",
+   "sum_mean_abs_shap": 0.0727,
+   "n_features": 16
+  }
+ ]
+}
